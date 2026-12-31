@@ -1,6 +1,6 @@
 ---
 name: vorhaben
-description: Regeln für größere Vorhaben und Modell-Routing. Kette von Brainstorming über Plan, Grill, Durchleuchtung und EGM-Welle bis zum Bau, Rollen und Modelle für Subagents, Prüfpunkte an Nahtstellen, Review-Staffel und Security-Review, lokal-agent, SearXNG, Orca-Stränge. Nutze, wenn ein größeres Feature, eine neue Fähigkeit oder ein Umbau geplant wird („lass uns ein größeres Feature planen“), beim Brainstorming, Plan oder Grill dazu, beim Bau nach Plan, beim Review eines Zweigs und vor dem Start mehrerer Subagents oder Orca-Stränge.
+description: Regeln für größere Vorhaben und Modell-Routing. Kette von Brainstorming über Plan, Grill, Durchleuchtung und EGM-Welle bis zum Bau, Rollen und Modelle für Subagents, Prüfpunkte an Nahtstellen, Review-Staffel und Security-Review, lokal-agent, SearXNG, Orca-Stränge. Nutze, wenn ein größeres Feature, eine neue Fähigkeit oder ein Umbau geplant wird („lass uns ein größeres Feature planen“), beim Brainstorming, Plan oder Grill dazu, beim Bau nach Plan, beim Review eines Zweigs, vor dem Start mehrerer Subagents oder Orca-Stränge und wenn ein neues Modell in den Modellkatalog kommt.
 ---
 
 # Vorhaben
